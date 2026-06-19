@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://darosed.github.io/m-c7app-com/sitemap.xml

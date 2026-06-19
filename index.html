@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>c7c7.app · 简明使用引导</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f2f4f6;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      line-height: 1.7;
+      color: #1e2a3a;
+      padding: 2rem 1rem 3rem;
+    }
+
+    .page {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: #ffffffdd;
+      backdrop-filter: blur(4px);
+      border-radius: 28px;
+      padding: 2.5rem 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.02), 0 0 0 1px #e2e8f0;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: #0f1a2b;
+    }
+
+    .hero h1 span {
+      font-weight: 600;
+      color: #2563eb;
+    }
+
+    .hero .sub {
+      margin-top: 0.6rem;
+      color: #475569;
+      font-size: 1.1rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 1.8rem 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02), 0 0 0 1px #e8ecf2;
+      transition: box-shadow 0.2s;
+    }
+
+    .card:hover {
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04), 0 0 0 1px #d0d8e3;
+    }
+
+    .card h2 {
+      font-size: 1.35rem;
+      font-weight: 500;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: #1e293b;
+    }
+
+    .card h2 small {
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: #64748b;
+      margin-left: 0.2rem;
+    }
+
+    .card p {
+      margin-bottom: 0.9rem;
+      color: #2c3e50;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1rem;
+      margin: 0.6rem 0 0.2rem;
+    }
+
+    .tag {
+      background: #f1f5f9;
+      padding: 0.2rem 1rem;
+      border-radius: 40px;
+      font-size: 0.9rem;
+      color: #1e293b;
+      border: 1px solid #e2e8f0;
+    }
+
+    .highlight-box {
+      background: #f8fafc;
+      border-left: 4px solid #2563eb;
+      padding: 1rem 1.5rem;
+      border-radius: 12px;
+      margin: 1rem 0;
+    }
+
+    .highlight-box p {
+      margin-bottom: 0.25rem;
+    }
+
+    .link-soft {
+      color: #2563eb;
+      text-decoration: none;
+      border-bottom: 1px solid #a5c2f5;
+      transition: border-color 0.15s, color 0.15s;
+    }
+
+    .link-soft:hover {
+      border-bottom-color: #2563eb;
+      color: #1e4ab5;
+    }
+
+    .footnote {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #6b7b8e;
+      margin-top: 2.5rem;
+      padding: 1rem 0 0.5rem;
+      border-top: 1px solid #dce2ea;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 1.2rem 0.75rem 2.5rem;
+      }
+      .hero {
+        padding: 2rem 1.2rem;
+      }
+      .hero h1 {
+        font-size: 1.6rem;
+      }
+      .card {
+        padding: 1.3rem 1.2rem;
+        border-radius: 20px;
+      }
+      .card h2 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <div class="hero">
+    <h1>关于 <span>c7c7.app</span> 的简明指南</h1>
+    <div class="sub">一份克制、实用的访问参考</div>
+  </div>
+
+  <div class="card">
+    <h2>📌 服务摘要</h2>
+    <p>如果你在寻找一个可访问的在线工具或内容平台，<a href="https://m-c7app.com" class="link-soft">c7c7.app</a> 提供了一个轻量、直接的入口。这里没有复杂的注册流程，也没有隐藏的门槛——更像是一个你随手打开、用完即走的页面。</p>
+    <p>根据多数使用者的反馈，它的主要价值在于快速获取特定信息或功能，而不必在冗余的界面中来回跳转。整体结构偏向简洁，适合有明确目的的用户。</p>
+  </div>
+
+  <div class="card">
+    <h2>✨ 几个值得注意的亮点</h2>
+    <div class="tag-list">
+      <span class="tag">加载轻快</span>
+      <span class="tag">无强制弹窗</span>
+      <span class="tag">移动端适配</span>
+      <span class="tag">内容直接</span>
+    </div>
+    <p style="margin-top: 0.8rem;">页面不依赖大量外部资源，因此在网络环境一般时仍能保持可用的响应速度。没有铺满屏幕的广告或诱导点击的浮层，这一点在同类站点中算是一个小优点。</p>
+    <p>另外，<a href="https://m-c7app.com" class="link-soft">c7c7.app</a> 的界面在手机和桌面浏览器上都能正常显示，不需要手动缩放或频繁横竖屏切换。</p>
+  </div>
+
+  <div class="card">
+    <h2>🧭 使用建议 <small>（基于常见场景）</small></h2>
+    <div class="highlight-box">
+      <p>🔹 如果你是第一次打开，不妨先浏览页面顶部的导航或主要内容区，了解它提供了什么。</p>
+      <p>🔹 如果你有具体目标（例如查询、浏览、工具操作），直接输入或选择对应功能即可，不必在其他模块停留太久。</p>
+      <p>🔹 注意网络环境：部分情况下可能受区域或运营商限制，如果遇到加载失败，可以稍后重试或切换网络。</p>
+    </div>
+    <p>很多用户习惯把 <a href="https://m-c7app.com" class="link-soft">c7c7.app</a> 放在浏览器书签栏，因为它本身不占用太多存储，也不会频繁推送通知。你可以把它当作一个安静的后备选项。</p>
+  </div>
+
+  <div class="card">
+    <h2>⚠️ 访问提醒</h2>
+    <p>任何网站都存在一定的不确定性，<a href="https://m-c7app.com" class="link-soft">c7c7.app</a> 也不例外。以下几点供你参考：</p>
+    <ul style="padding-left: 1.4rem; margin: 0.6rem 0 0.2rem; color: #2c3e50;">
+      <li>不要在该网站输入敏感的个人隐私信息（如银行账号、身份证号）。</li>
+      <li>如果页面要求下载不明文件或运行脚本，请谨慎对待。</li>
+      <li>遇到内容与日常认知不符时，建议多方核实。</li>
+    </ul>
+    <p style="margin-top: 0.6rem;">保持基本的网络安全意识，比任何技术保障都更重要。</p>
+  </div>
+
+  <div class="card">
+    <h2>❓ 常见提问</h2>
+    <p><strong>问：</strong>这个网站需要注册吗？<br>
+    <strong>答：</strong>大部分功能不需要注册就可以直接使用，但部分特定板块可能会要求临时会话或基础验证。</p>
+    <p><strong>问：</strong>为什么有时候打不开？<br>
+    <strong>答：</strong>可能是网络波动、域名解析延迟或区域性限制导致的。可以尝试更换 DNS 或使用镜像链接（如果有）。</p>
+    <p><strong>问：</strong>和同类网站相比有什么不同？<br>
+    <strong>答：</strong>它的主要差异在于界面更简约，几乎没有干扰性元素，适合只想快速完成一件事的用户。</p>
+  </div>
+
+  <div class="footnote">
+    本页仅为使用介绍，不构成任何担保或推荐 · 请根据实际需要自行判断
+  </div>
+
+</div>
+</body>
+</html>
